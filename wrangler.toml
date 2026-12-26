@@ -1,0 +1,7 @@
+name = "short-url"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# No id: Cloudflare creates the KV namespace on the first deploy
+[[kv_namespaces]]
+binding = "LINKS"
