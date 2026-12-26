@@ -1,0 +1,9 @@
+# Optional. Rename to wrangler.toml to manage bindings from code.
+# Once renamed, this file replaces the dashboard settings for bindings.
+name = "url-shortener"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "LINKS"
+id = "PASTE_YOUR_KV_NAMESPACE_ID"
